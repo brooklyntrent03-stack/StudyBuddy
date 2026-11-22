@@ -1,0 +1,12 @@
+google-genai
+google-api-python-client
+pypdf
+gtts
+edge-tts
+fpdf2
+numpy
+requests
+fastapi
+uvicorn
+python-multipart
+uharfbuzz
